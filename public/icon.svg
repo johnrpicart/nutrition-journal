@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#0c0c0c" rx="32"/>
+  <circle cx="96" cy="96" r="72" fill="none" stroke="#d4a853" stroke-width="6"/>
+  <text x="96" y="108" font-family="serif" font-size="52" font-weight="bold" fill="#d4a853" text-anchor="middle">NJ</text>
+</svg>
